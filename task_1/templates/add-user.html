@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block title %}
+  add user
+{% endblock %}
+
+{% block content %}
+  <form  action="/add-user"  method="post">
+    <div class="mb-3">
+      <label for="exampleInputEmail1" class="form-label">user name</label>
+      <input type="text" name="name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" />
+      <div id="emailHelp" class="form-text">We'll never share your user name with anyone else.</div>
+    </div>
+    <div class="mb-3">
+      <label for="exampleInputPassword1"  class="form-label">email</label>
+      <input type="text" name="email" class="form-control" id="exampleInputPassword1" />
+    </div>
+    <div class="mb-3 form-check">
+      <label for="exampleInputPassword1" class="form-label">age</label>
+      <input type="number" name="age" class="form-control" id="exampleInputPassword1" />
+    </div>
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+{% endblock %}

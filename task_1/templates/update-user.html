@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}update user{% endblock title %}
+
+{% block content %}
+
+  <form action="/update-user/{{id}}"   method="post">
+    <div class="mb-3">
+      <label for="exampleInputEmail1" class="form-label">user name</label>
+      <input type="text"  placeholder="{{name}}" name="name" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+    {% if isUserFound == false %}
+      <p>enter a valid id</p>
+    {% endif %}
+  </form>
+
+
+{% endblock content %}
